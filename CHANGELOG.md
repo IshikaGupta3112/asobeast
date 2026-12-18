@@ -3,6 +3,14 @@
 All notable changes to asobeast are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [2.3.0](https://github.com/AsoBeast/asobeast/compare/v2.2.1...v2.3.0) (2026-12-18)
+
+
+### Features
+
+* **api:** keep the first dates and the score at reply of a review ([#1192](https://github.com/AsoBeast/asobeast/issues/1192)) ([4e71314](https://github.com/AsoBeast/asobeast/commit/4e71314ce2069492fd38ca518ad226ce375abc7f))
+* **api:** list the reviews of every app in one queue ([#1196](https://github.com/AsoBeast/asobeast/issues/1196)) ([c41b468](https://github.com/AsoBeast/asobeast/commit/c41b4680565456e29f9dbe3c964078762fa56f1f))
+
 ## [2.2.1](https://github.com/AsoBeast/asobeast/compare/v2.2.0...v2.2.1) (2026-12-17)
 
 
